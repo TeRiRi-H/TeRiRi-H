@@ -1,0 +1,52 @@
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=1400&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=TeRiRi-H+%2F+AI+Application+Developer;From+questions+to+verifiable+SQL;Building+agents+you+can+inspect" alt="TeRiRi-H / AI Application Developer" />
+
+我开发电商 **AI Agent**，让运营人员用日常语言查数据，展开 SQL 和结果行就能核对金额。
+
+</div>
+
+## 🔭 Focus
+
+- **多轮问数** · 用户追问「那天猫呢？」时，沿用上一轮的日期和指标，只切换渠道。换店时清空旧条件。
+- **查询隔离** · 用 `sqlglot` 检查 SQL 语法树，再由服务端按店铺创建只读视图。即使模型漏写 `WHERE`，查询也只看得到当前店铺。
+- **检索与语音** · 用 RRF 合并关键词和向量检索结果，回答附上原文出处。用户插话时，取消上一轮播报并丢弃迟到的回复。
+
+## 🧩 Featured Project
+
+### [星帆 · 电商经营 Agent](https://github.com/TeRiRi-H/ecommerce-ops-agent)
+
+> 一家店近 7 天比前 7 天多卖了 3,517 元。哪个渠道贡献最大？
+
+在星帆的模拟数据里，微信小程序成交额最高，却比前 7 天少了 3,859 元。抖音小店多卖了 **6,248 元**，天猫多卖了 1,128 元。三个渠道的变化加起来，正好是 3,517 元。
+
+| 工程问题 | 我的做法 |
+| --- | --- |
+| 如何核对金额？ | 模型选工具，程序算金额，工作台通过 SSE 展示参数、SQL 和结果行。 |
+| 谁能确认补货？ | Agent 只查库存。运营调整数量并提交，主管审批。每次写入都核对单号和版本。 |
+| 怎样做回归测试？ | 用独立 SQL 核对工具返回值。在一组固定的模拟数据上，DeepSeek Flash 首次通过了全部 14 道常规取数题。 |
+
+[查看经营概览](https://github.com/TeRiRi-H/ecommerce-ops-agent/blob/main/docs/overview.png) · [阅读工具调用代码](https://github.com/TeRiRi-H/ecommerce-ops-agent/blob/main/src/app/services/tool_agent.py) · [逐题评测记录](https://github.com/TeRiRi-H/ecommerce-ops-agent/blob/main/frontend/src/lib/eval-report.json)
+
+## 🌱 Open Source
+
+- **已合并** · [AgentScope #4591](https://github.com/agentscope-ai/agentscope/pull/4591)　修复静态 RAG 把工具调用和思考内容送进嵌入模型的问题。消息里没有可检索内容时，直接跳过检索。
+- **待审** · [DB-GPT #3498](https://github.com/eosphoros-ai/DB-GPT/pull/3498)　将用户的原始问题传给检索评测指标。
+- **待审** · [RAGFlow #23544](https://github.com/infiniflow/ragflow/pull/23544)　让 Python SDK 在上传或更新文档后同步分块方式。
+- **待审** · [TEN Framework #2452](https://github.com/TEN-framework/ten-framework/pull/2452)　为语音助手补充回归测试，覆盖 `<think>` 标签被拆到多个流式片段的情况。
+
+## 🛠 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,nextjs,ts,vue,flutter,mysql,redis,docker,git,linux&amp;perline=11" alt="Python, FastAPI, Next.js, TypeScript, Vue, Flutter, MySQL, Redis, Docker, Git, Linux" />
+</p>
+
+**Agent** · LangGraph · LangChain · Pydantic<br>
+**Data** · DuckDB · sqlglot · SQLite
+
+## 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TeRiRi-H/TeRiRi-H/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/TeRiRi-H/TeRiRi-H/output/github-snake.svg" alt="TeRiRi-H 的 GitHub 贡献日历" />
+</picture>
