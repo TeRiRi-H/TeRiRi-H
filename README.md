@@ -32,9 +32,11 @@
 
 - **已合并** · [AgentScope #4591](https://github.com/agentscope-ai/agentscope/pull/4591)　修复静态 RAG 把工具调用和思考内容送进嵌入模型的问题。消息里没有可检索内容时，直接跳过检索。
 - **已合并** · [DeerFlow #9212](https://github.com/bytedance/deer-flow/pull/9212)　修复控制台表格被多行表头或单元格拆行的问题，不改变文件导出。
+- **已合并** · [LightRAG #5246](https://github.com/HKUDS/LightRAG/pull/5246)　修复重排服务的错误响应体无法解码时丢失 HTTP 状态码的问题，让原有重试策略仍能区分临时故障和永久错误，并补充回归测试。
+- **已合并** · [RAGFlow #23545](https://github.com/infiniflow/ragflow/pull/23545) / [#23607](https://github.com/infiniflow/ragflow/pull/23607)　修正两处 Python SDK 文档示例：补齐检索必填参数，让非流式 Agent 示例正确读取迭代器结果。
 - **审核通过，未合并** · [DB-GPT #3507](https://github.com/eosphoros-ai/DB-GPT/pull/3507)　让评测指标描述可序列化，并补充回归测试。
-- **待审** · [DB-GPT #3498](https://github.com/eosphoros-ai/DB-GPT/pull/3498)　将用户的原始问题传给检索评测指标。
-- **待审** · [RAGFlow #23544](https://github.com/infiniflow/ragflow/pull/23544)　让 Python SDK 在上传或更新文档后同步分块方式。
+- **审核通过，未合并** · [DB-GPT #3498](https://github.com/eosphoros-ai/DB-GPT/pull/3498)　将用户的原始问题传给检索评测指标。
+- **审核通过，未合并** · [RAGFlow #23544](https://github.com/infiniflow/ragflow/pull/23544)　让 Python SDK 在上传或更新文档后同步分块方式。
 - **待审** · [TEN Framework #2452](https://github.com/TEN-framework/ten-framework/pull/2452)　为语音助手补充回归测试，覆盖 `<think>` 标签被拆到多个流式片段的情况。
 
 ## 🛠 Tech Stack
