@@ -30,7 +30,8 @@
 
 ## 🌱 Open Source
 
-- **已合并** · [AgentScope #4591](https://github.com/agentscope-ai/agentscope/pull/4591)　修复静态 RAG 把工具调用和思考内容送进嵌入模型的问题。消息里没有可检索内容时，直接跳过检索。
+- **已合并** · [AgentScope #4591](https://github.com/agentscope-ai/agentscope/pull/4591) / [#4675](https://github.com/agentscope-ai/agentscope/pull/4675)　修复静态 RAG 把工具调用和思考内容送进嵌入模型的问题。消息里没有可检索内容时，直接跳过检索。 重排提示词的占位符在配置时校验，避免运行时才报错。
+- **已合并** · [AgentScope #4655](https://github.com/agentscope-ai/agentscope/pull/4655)　实时语音合成跳过空文本和纯空白片段，后续片段仍能正常播报。
 - **已合并** · [DeerFlow #9212](https://github.com/bytedance/deer-flow/pull/9212)　修复控制台表格被多行表头或单元格拆行的问题，不改变文件导出。
 - **已合并** · [LightRAG #5246](https://github.com/HKUDS/LightRAG/pull/5246)　修复重排服务的错误响应体无法解码时丢失 HTTP 状态码的问题，让原有重试策略仍能区分临时故障和永久错误，并补充回归测试。
 - **已合并** · [RAGFlow #23545](https://github.com/infiniflow/ragflow/pull/23545) / [#23607](https://github.com/infiniflow/ragflow/pull/23607)　修正两处 Python SDK 文档示例：补齐检索必填参数，让非流式 Agent 示例正确读取迭代器结果。
