@@ -32,8 +32,10 @@
 
 - **已合并** · [AgentScope #4591](https://github.com/agentscope-ai/agentscope/pull/4591) / [#4675](https://github.com/agentscope-ai/agentscope/pull/4675)　修复静态 RAG 把工具调用和思考内容送进嵌入模型的问题。消息里没有可检索内容时，直接跳过检索。 重排提示词的占位符在配置时校验，避免运行时才报错。
 - **已合并** · [AgentScope #4655](https://github.com/agentscope-ai/agentscope/pull/4655)　实时语音合成跳过空文本和纯空白片段，后续片段仍能正常播报。
+- **已合并** · [AgentScope #4730](https://github.com/agentscope-ai/agentscope/pull/4730) / [#4738](https://github.com/agentscope-ai/agentscope/pull/4738)　DashScope 批量语音识别保留供应商请求 ID 和用量，并在拒绝原始 PCM 时提示如何封装为 WAV。
 - **已合并** · [DeerFlow #9212](https://github.com/bytedance/deer-flow/pull/9212)　修复控制台表格被多行表头或单元格拆行的问题，不改变文件导出。
 - **已合并** · [LightRAG #5246](https://github.com/HKUDS/LightRAG/pull/5246) / [#5302](https://github.com/HKUDS/LightRAG/pull/5302)　修复重排服务的错误响应体无法解码时丢失 HTTP 状态码的问题，让原有重试策略仍能区分临时故障和永久错误，并补充回归测试。 自定义重排器返回超量结果时，在记录检索诊断前按 `top_n` 截断。
+- **已合并** · [LightRAG #5337](https://github.com/HKUDS/LightRAG/pull/5337) / [#5338](https://github.com/HKUDS/LightRAG/pull/5338)　修复非 UTF-8 输出流下图差异命令丢失 JSON、误报退出码的问题；GraphML 导出保留节点和边文本中的原始换行。
 - **已合并** · [RAGFlow #23545](https://github.com/infiniflow/ragflow/pull/23545) / [#23607](https://github.com/infiniflow/ragflow/pull/23607)　修正两处 Python SDK 文档示例：补齐检索必填参数，让非流式 Agent 示例正确读取迭代器结果。
 - **审核通过，未合并** · [DB-GPT #3507](https://github.com/eosphoros-ai/DB-GPT/pull/3507)　让评测指标描述可序列化，并补充回归测试。
 - **审核通过，未合并** · [DB-GPT #3498](https://github.com/eosphoros-ai/DB-GPT/pull/3498)　将用户的原始问题传给检索评测指标。
