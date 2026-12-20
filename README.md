@@ -39,6 +39,7 @@
 - **已合并** · [RAGFlow #23545](https://github.com/infiniflow/ragflow/pull/23545) / [#23607](https://github.com/infiniflow/ragflow/pull/23607)　修正两处 Python SDK 文档示例：补齐检索必填参数，让非流式 Agent 示例正确读取迭代器结果。
 - **已合并** · [RAGFlow #23853](https://github.com/infiniflow/ragflow/pull/23853)　Python SDK 列出分块时保留服务端返回的类型，可区分图片和文本分块。
 - **已发布** · Dify 官方插件：[#4487](https://github.com/langgenius/dify-official-plugins/pull/4487) 让段落和全文分块模式都能同时清理空白、移除链接与邮箱，随 Parent-child Chunker 0.0.18 发布；[#4455](https://github.com/langgenius/dify-official-plugins/pull/4455) 修复 Regex Extract 缺少输入时仍输出匹配结果的问题，由维护者纳入 [#4479](https://github.com/langgenius/dify-official-plugins/pull/4479)，随 Regex 0.0.13 发布。
+- **已合并** · [Dify #4488](https://github.com/langgenius/dify-official-plugins/pull/4488)　问答插件导入 CSV 时按文本读取，保留前导零、`NA`、`NULL` 和空字段。
 - **审核通过，未合并** · [DB-GPT #3507](https://github.com/eosphoros-ai/DB-GPT/pull/3507)　让评测指标描述可序列化，并补充回归测试。
 - **审核通过，未合并** · [DB-GPT #3498](https://github.com/eosphoros-ai/DB-GPT/pull/3498)　将用户的原始问题传给检索评测指标。
 - **审核通过，未合并** · [RAGFlow #23544](https://github.com/infiniflow/ragflow/pull/23544)　让 Python SDK 在上传或更新文档后同步分块方式。
