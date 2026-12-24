@@ -33,6 +33,7 @@
 - **已合并** · [AgentScope #4591](https://github.com/agentscope-ai/agentscope/pull/4591) / [#4675](https://github.com/agentscope-ai/agentscope/pull/4675)　修复静态 RAG 把工具调用和思考内容送进嵌入模型的问题。消息里没有可检索内容时，直接跳过检索。 重排提示词的占位符在配置时校验，避免运行时才报错。
 - **已合并** · [AgentScope #4655](https://github.com/agentscope-ai/agentscope/pull/4655)　实时语音合成跳过空文本和纯空白片段，后续片段仍能正常播报。
 - **已合并** · [AgentScope #4730](https://github.com/agentscope-ai/agentscope/pull/4730) / [#4738](https://github.com/agentscope-ai/agentscope/pull/4738)　DashScope 批量语音识别保留供应商请求 ID 和用量，并在拒绝原始 PCM 时提示如何封装为 WAV。
+- **已合并** · [AgentScope #4660](https://github.com/agentscope-ai/agentscope/pull/4660)　知识库文档重试支持仍可读取的旧存储桶文件；源文件不可用时返回 409，不再报 500。
 - **已合并** · [DeerFlow #9212](https://github.com/bytedance/deer-flow/pull/9212) / [#9402](https://github.com/bytedance/deer-flow/pull/9402)　让查询预览、表结构检查和统计摘要中的多行文本保持单行显示，不改变原始 SQL 标识符或导出内容。
 - **已合并** · [DeerFlow #9573](https://github.com/bytedance/deer-flow/pull/9573)　阻止 JSON 导出静默丢失以带时区时间为键的 DuckDB 映射条目，并补充回归测试。
 - **已合并** · [DeerFlow #9614](https://github.com/bytedance/deer-flow/pull/9614)　图表命令在发出请求前校验工具名称，跳过无效项并继续处理同批有效项。
@@ -45,6 +46,10 @@
 - **已发布** · [Dify #4502](https://github.com/langgenius/dify-official-plugins/pull/4502)　修复段落清洗误删 `ï`、`¿` 和 `¾` 等字符的问题，随 [Parent-child Chunker 0.0.19](https://marketplace.dify.ai/plugin/langgenius/parentchild_chunker?language=en-US) 发布。
 - **已发布** · [Dify #4488](https://github.com/langgenius/dify-official-plugins/pull/4488)　问答插件导入 CSV 时保留前导零、`NA`、`NULL` 和空字段，随 [Q&A Processor 0.0.17](https://marketplace.dify.ai/plugin/langgenius/qa_chunk) 发布。
 - **已发布** · [Dify #4507](https://github.com/langgenius/dify-official-plugins/pull/4507)　修复 General Chunker 按字符分块时丢失相邻块重叠内容的问题，并补充连续中文和最大重叠的回归测试，随 [General Chunker 0.0.21](https://marketplace.dify.ai/plugin/langgenius/general_chunker?language=en-US) 发布。
+- **已合并** · [ModelScope ms-swift #10888](https://github.com/modelscope/ms-swift/pull/10888)　修复 Qwen3-Coder 和 Qwen3.5 工具调用参数解析丢失有效缩进、末尾空白和纯空白字符串的问题。
+- **已合并** · [ModelScope ms-swift #10893](https://github.com/modelscope/ms-swift/pull/10893) / [#10896](https://github.com/modelscope/ms-swift/pull/10896)　偏好数据转换支持自定义角色字段，缺少 `chosen` 时保留原有答案，显式 `chosen` 仍优先。
+- **已合并** · [ModelScope ms-swift #10892](https://github.com/modelscope/ms-swift/pull/10892) / [#10890](https://github.com/modelscope/ms-swift/pull/10890)　增量推理缓存读取跳过损坏的 UTF-8 行、保留有效记录；FSDP 配置缺少必需字段时明确报错，不再静默忽略设置。
+- **已合并** · [ModelScope ms-swift #10887](https://github.com/modelscope/ms-swift/pull/10887)　修复 v5 目录迁移后中英文 v4 文档里的失效示例链接。
 - **审核通过，未合并** · [DB-GPT #3507](https://github.com/eosphoros-ai/DB-GPT/pull/3507)　让评测指标描述可序列化，并补充回归测试。
 - **审核通过，未合并** · [DB-GPT #3498](https://github.com/eosphoros-ai/DB-GPT/pull/3498)　将用户的原始问题传给检索评测指标。
 - **审核通过，未合并** · [RAGFlow #23544](https://github.com/infiniflow/ragflow/pull/23544)　让 Python SDK 在上传或更新文档后同步分块方式。
