@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 418" width="460" height="418" role="img"><title>TeRiRi-H · 2026-12-25 · 65 merged PRs, 28 in Dify Official Plugins</title>
+<defs><linearGradient id="bg"><stop stop-color="#101d32"/><stop offset="1" stop-color="#112842"/></linearGradient><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#63e6cc" stop-opacity=".5"/><stop offset="1" stop-color="#63e6cc" stop-opacity=".01"/></linearGradient></defs>
+<rect width="460" height="418" rx="18" fill="url(#bg)"/>
+<g font-family="Segoe UI,Arial,Microsoft YaHei,sans-serif" fill="#f2f7ff">
+<text x="26" y="33" font-size="15" fill="#65e8ce" font-weight="700">MERGED PULL REQUESTS</text>
+<text x="318" y="33" font-size="16" fill="#b4c9df" font-weight="500">2026-12-25</text>
+<text x="24" y="92" font-size="56" fill="#fff" font-weight="700">65</text>
+<text x="105" y="86" font-size="20" fill="#f2f7ff" font-weight="500">个上游 PR  已合并</text>
+<text x="330" y="86" font-size="19" fill="#b4c9df" font-weight="500">9 个仓库</text>
+<path d="M28 167H434" stroke="#385472"/>
+<path d="M28,166.0 L42,166.0 L56,166.0 L70,166.0 L84,166.0 L98,166.0 L112,166.0 L126,166.0 L140,166.0 L154,166.0 L168,166.0 L182,166.0 L196,165.0 L210,165.0 L224,165.0 L238,165.0 L252,165.0 L266,164.1 L280,164.1 L294,161.2 L308,158.2 L322,154.4 L336,151.4 L350,150.5 L364,149.5 L378,147.6 L392,144.7 L406,143.7 L420,136.9 L434,103.9 V167 H28Z" fill="url(#fill)"/>
+<path d="M28,166.0 L42,166.0 L56,166.0 L70,166.0 L84,166.0 L98,166.0 L112,166.0 L126,166.0 L140,166.0 L154,166.0 L168,166.0 L182,166.0 L196,165.0 L210,165.0 L224,165.0 L238,165.0 L252,165.0 L266,164.1 L280,164.1 L294,161.2 L308,158.2 L322,154.4 L336,151.4 L350,150.5 L364,149.5 L378,147.6 L392,144.7 L406,143.7 L420,136.9 L434,103.9" fill="none" stroke="#65e8ce" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="434" cy="104" r="5" fill="#65e8ce"/>
+<text x="26" y="193" font-size="15" fill="#b4c9df" font-weight="500">11/26</text>
+<text x="138" y="193" font-size="17" fill="#65e8ce" font-weight="600">近 30 天累计合并  +64</text>
+<text x="384" y="193" font-size="15" fill="#b4c9df" font-weight="500">12/25</text>
+<path d="M26 212H434" stroke="#385472"/><g transform="translate(0 211)">
+<text x="26" y="33" font-size="15" fill="#88c3ff" font-weight="700">DIFY OFFICIAL PLUGINS</text>
+<text x="24" y="92" font-size="54" fill="#fff" font-weight="700">#20</text>
+<text x="147" y="86" font-size="20" fill="#f2f7ff" font-weight="500">贡献者排名</text>
+<text x="26" y="127" font-size="17" fill="#b4c9df" font-weight="500">dify-official-plugins</text>
+<rect x="195" y="116" width="172" height="10" rx="5" fill="#263f5b"/><rect x="195" y="116" width="172.00" height="10" rx="4" fill="#72b6ff"/>
+<text x="377" y="127" font-size="16" fill="#72b6ff" font-weight="700">28 PR</text>
+<text x="26" y="158" font-size="17" fill="#b4c9df" font-weight="500">dify-docs</text>
+<rect x="195" y="147" width="172" height="10" rx="5" fill="#263f5b"/><rect x="195" y="147" width="43.00" height="10" rx="4" fill="#68ddd0"/>
+<text x="377" y="158" font-size="16" fill="#68ddd0" font-weight="700">7 PR</text>
+<text x="26" y="189" font-size="17" fill="#b4c9df" font-weight="500">dify</text>
+<rect x="195" y="178" width="172" height="10" rx="5" fill="#263f5b"/><rect x="195" y="178" width="6.14" height="10" rx="4" fill="#c1a5ff"/>
+<text x="377" y="189" font-size="16" fill="#c1a5ff" font-weight="700">1 PR</text>
+</g></g></svg>
