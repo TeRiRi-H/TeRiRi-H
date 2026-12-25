@@ -8,18 +8,24 @@
 
 ## 🔧 Open Source
 
+<!-- profile-stats:start -->
+
 <a href="https://github.com/langgenius/dify-official-plugins/pulls?q=is%3Apr+is%3Amerged+author%3ATeRiRi-H">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/dify-mobile.svg" />
-    <img src="assets/dify.svg" width="100%" alt="截至 2026-12-25，9 个上游仓库合并了我的 65 个 PR，其中 Dify 官方插件 28 个。11 月 26 日至 12 月 25 日，按该仓库 main 分支提交数排名第 1" />
+    <img src="assets/dify.svg" width="100%" alt="截至 2026-12-25，9 个上游仓库合并了我的 65 个 PR。Dify 官方插件近 30 天按提交数统计，第 1 名，历史最佳 #1" />
   </picture>
 </a>
 
 ### [Dify Official Plugins](https://github.com/langgenius/dify-official-plugins)
 
-2026 年 11 月 26 日至 12 月 25 日（UTC），我在 Dify 官方插件仓库的 [main 分支](https://github.com/langgenius/dify-official-plugins/commits/main/?since=2026-11-26&until=2026-12-25) 有 **28 次提交**，按提交数在 46 位贡献者中排名 **第 1**。同期，维护者合并了我的 [28 个插件 PR](https://github.com/langgenius/dify-official-plugins/pulls?q=is%3Apr+is%3Amerged+author%3ATeRiRi-H+merged%3A2026-11-26..2026-12-25)。
+2026-11-26 至 2026-12-25（UTC），我在 Dify 官方插件仓库的 [main 分支](https://github.com/langgenius/dify-official-plugins/commits/main/?since=2026-11-26&until=2026-12-25) 有 **28 次提交**，在 46 位贡献者中排名 **第 1 名**。同期合并了 [我的 28 个插件 PR](https://github.com/langgenius/dify-official-plugins/pulls?q=is%3Apr+is%3Amerged+author%3ATeRiRi-H+merged%3A2026-11-26..2026-12-25)。
 
-截至 12 月 25 日，Dify 的三个仓库共合并了我的 **36 个 PR**，其中官方插件 28 个、文档仓库 7 个、主仓库 1 个。
+[**历史最佳 #1**](https://github.com/TeRiRi-H/TeRiRi-H/tree/37f06b27f4292a18b5d23e86032b4f8e6dd0683c#-open-source) · 2026-11-26 至 2026-12-25，按 30 天内的提交数统计。
+
+截至 2026-12-25，Dify 的三个仓库共合并了我的 **36 个 PR**，其中官方插件 28 个、文档仓库 7 个、主仓库 1 个。
+
+<!-- profile-stats:end -->
 
 <table width="100%">
 <tr>
