@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=1600&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=TeRiRi-H+%2F+AI+Application+Developer;Building+tools+for+AI+agents;Contributing+to+Dify+plugins" alt="TeRiRi-H / AI Application Developer" />
 </p>
 
-我做 **AI 应用与 Agent 开发**，主要参与 [Dify 官方插件](https://github.com/langgenius/dify-official-plugins) 的开发。
+我专注于 **AI 应用与 Agent 开发**，是 **[Dify 官方插件](https://github.com/langgenius/dify-official-plugins)的主要开源贡献者之一**，主要关注工具调用、知识检索与 Agent 执行可靠性。
 
 我的两个项目都从一个具体问题开始。用 [星帆](https://github.com/TeRiRi-H/ecommerce-ops-agent) 查哪些商品需要补货，用 [Meet](https://github.com/TeRiRi-H/meet) 和朋友商量去哪儿吃饭。
 
@@ -74,6 +74,8 @@
 **「最近七天销售额最高的十款商品，哪些需要补货？」** 星帆按渠道找出热销商品，逐款核对全店库存。查不到库存记录时，页面会标明「证据不足」，避免把缺失数据算作库存充足。
 
 我还做了自然语言工作流。运营说「每周一早上九点分析上周销售、库存风险和客户流失，生成报告，异常时建待办」，星帆就生成一份可在画布上试跑的草稿。发布后才会定时执行，遇到异常会创建待办，重复执行时会去重。
+
+[在线体验星帆（免登录，只读）](https://ops.teririh.icu/) · [场景回放](https://ops.teririh.icu/?view=demo)
 
 [经营概览](https://github.com/TeRiRi-H/ecommerce-ops-agent/blob/main/docs/overview.png) · [工作流画布](https://github.com/TeRiRi-H/ecommerce-ops-agent/blob/main/docs/v2.0.md) · [自然语言工作流](https://github.com/TeRiRi-H/ecommerce-ops-agent/blob/main/docs/v2.2.md) · [检索与观测](https://github.com/TeRiRi-H/ecommerce-ops-agent/blob/main/docs/v2.3.md)
 
