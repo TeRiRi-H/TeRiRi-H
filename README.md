@@ -60,7 +60,7 @@
 
 - [AgentScope #4591](https://github.com/agentscope-ai/agentscope/pull/4591) · 静态 RAG 只检索有效输入，过滤工具调用和思考内容。
 - [LightRAG #5246](https://github.com/HKUDS/LightRAG/pull/5246) · 重排服务返回的错误消息无法解码时，仍保留 HTTP 状态码供重试策略判断。
-- [DeerFlow #9573](https://github.com/bytedance/deer-flow/pull/9573) · 修复 DuckDB 映射以带时区时间为键时，导出 JSON 会丢失条目的问题。
+- [DeerFlow #9573](https://github.com/bytedance/deer-flow/pull/9573) · 修复 DuckDB 映射以带时区时间为键时，导出 JSON 会丢失条目的问题。 [#9664](https://github.com/bytedance/deer-flow/pull/9664) 修复 Windows 下大型 CSV 回归测试因用例 ID 过长而无法执行的问题，保留原测试数据和断言。
 - [ms-swift #10888](https://github.com/modelscope/ms-swift/pull/10888) · 解析 Qwen 工具调用时保留参数里的缩进和末尾空白。
 - [RAGFlow #23853](https://github.com/infiniflow/ragflow/pull/23853) · Python SDK 保留分块类型，调用方可以区分图片与文本。
 
