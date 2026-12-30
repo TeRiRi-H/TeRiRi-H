@@ -49,7 +49,7 @@
 - **图表绘制** · 横轴标签重复时仍按原顺序绘制折线。饼图类别和数值数量不一致时提示错误，避免遗漏数据。[#4523](https://github.com/langgenius/dify-official-plugins/pull/4523) · [#4525](https://github.com/langgenius/dify-official-plugins/pull/4525)
 - **工具调用** · 区分搜索无结果、输入为空和服务端报错，让调用方知道何时需要补充参数。[#4542](https://github.com/langgenius/dify-official-plugins/pull/4542) · [#4540](https://github.com/langgenius/dify-official-plugins/pull/4540) · [#4538](https://github.com/langgenius/dify-official-plugins/pull/4538)
 - **数据与工具执行** · SQLite 查询保留同名列的全部值，Telegraph 验证账号时不再发布测试页，单次发布只调用一次创建接口。[#4554](https://github.com/langgenius/dify-official-plugins/pull/4554) · [#4553](https://github.com/langgenius/dify-official-plugins/pull/4553)
-- **文档工程** · 修复跨平台路径和嵌套代码块引起的校验误报，同步中文版 AI 辅助贡献指南。[Dify Docs #1415](https://github.com/langgenius/dify-docs/pull/1415) · [#1421](https://github.com/langgenius/dify-docs/pull/1421) · [Dify #49508](https://github.com/langgenius/dify/pull/49508)
+- **文档工程** · 修复跨平台路径和嵌套代码块引起的校验误报，补齐产品导航链接校验，保留 OpenAPI 嵌套示例的完整错误路径，同步中文版 AI 辅助贡献指南。[Dify Docs #1415](https://github.com/langgenius/dify-docs/pull/1415) · [#1421](https://github.com/langgenius/dify-docs/pull/1421) · [#1425](https://github.com/langgenius/dify-docs/pull/1425) · [#1432](https://github.com/langgenius/dify-docs/pull/1432) · [Dify #49508](https://github.com/langgenius/dify/pull/49508)
 
 [官方插件已合并 PR](https://github.com/langgenius/dify-official-plugins/pulls?q=is%3Apr+is%3Amerged+author%3ATeRiRi-H) · [插件贡献者列表](https://github.com/langgenius/dify-official-plugins/graphs/contributors) · [Dify 相关已合并 PR](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+org%3Alanggenius+author%3ATeRiRi-H&type=pullrequests)
 
