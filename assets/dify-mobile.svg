@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 418" width="460" height="418" role="img">
-<title>TeRiRi-H · 76 merged PRs · Dify Official Plugins · 2026-12-01 – 2026-12-30 · 第 1 名 · 历史最佳 #1</title>
+<title>TeRiRi-H · 76 merged PRs · Dify Official Plugins · 2026-12-02 – 2026-12-31 · 第 1 名 · 历史最佳 #1</title>
 <defs><linearGradient id="bg"><stop stop-color="#101d32"/><stop offset="1" stop-color="#112842"/></linearGradient><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#63e6cc" stop-opacity=".5"/><stop offset="1" stop-color="#63e6cc" stop-opacity=".01"/></linearGradient></defs>
 <rect width="460" height="418" rx="18" fill="url(#bg)"/>
 <g font-family="Segoe UI,Arial,Microsoft YaHei,sans-serif" fill="#f2f7ff">
 <text x="26" y="33" font-size="15" fill="#65e8ce" font-weight="700" text-anchor="start">MERGED PULL REQUESTS</text>
-<text x="434" y="33" font-size="16" fill="#b4c9df" font-weight="500" text-anchor="end">2026-12-30</text>
+<text x="434" y="33" font-size="16" fill="#b4c9df" font-weight="500" text-anchor="end">2026-12-31</text>
 <text x="24" y="92" font-size="56" fill="#fff" font-weight="700" text-anchor="start">76</text>
 <text x="112" y="86" font-size="19" fill="#f2f7ff" font-weight="500" text-anchor="start">个上游 PR 已合并</text>
 <text x="434" y="86" font-size="18" fill="#b4c9df" font-weight="500" text-anchor="end">9 个仓库</text>
 <path d="M28 167H434" stroke="#385472"/>
-<path d="M28,166.0 L42,166.0 L56,166.0 L70,166.0 L84,166.0 L98,166.0 L112,166.0 L126,165.2 L140,165.2 L154,165.2 L168,165.2 L182,165.2 L196,164.3 L210,164.3 L224,161.9 L238,159.4 L252,156.1 L266,153.6 L280,152.8 L294,151.9 L308,150.3 L322,147.8 L336,147.0 L350,141.2 L364,113.1 L378,113.1 L392,113.1 L406,108.1 L420,107.3 L434,104.0 V167 H28Z" fill="url(#fill)"/>
-<path d="M28,166.0 L42,166.0 L56,166.0 L70,166.0 L84,166.0 L98,166.0 L112,166.0 L126,165.2 L140,165.2 L154,165.2 L168,165.2 L182,165.2 L196,164.3 L210,164.3 L224,161.9 L238,159.4 L252,156.1 L266,153.6 L280,152.8 L294,151.9 L308,150.3 L322,147.8 L336,147.0 L350,141.2 L364,113.1 L378,113.1 L392,113.1 L406,108.1 L420,107.3 L434,104.0" fill="none" stroke="#65e8ce" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M28,166.0 L42,166.0 L56,166.0 L70,166.0 L84,166.0 L98,166.0 L112,165.2 L126,165.2 L140,165.2 L154,165.2 L168,165.2 L182,164.3 L196,164.3 L210,161.9 L224,159.4 L238,156.1 L252,153.6 L266,152.8 L280,151.9 L294,150.3 L308,147.8 L322,147.0 L336,141.2 L350,113.1 L364,113.1 L378,113.1 L392,108.1 L406,107.3 L420,104.0 L434,104.0 V167 H28Z" fill="url(#fill)"/>
+<path d="M28,166.0 L42,166.0 L56,166.0 L70,166.0 L84,166.0 L98,166.0 L112,165.2 L126,165.2 L140,165.2 L154,165.2 L168,165.2 L182,164.3 L196,164.3 L210,161.9 L224,159.4 L238,156.1 L252,153.6 L266,152.8 L280,151.9 L294,150.3 L308,147.8 L322,147.0 L336,141.2 L350,113.1 L364,113.1 L378,113.1 L392,108.1 L406,107.3 L420,104.0 L434,104.0" fill="none" stroke="#65e8ce" stroke-width="3.5" stroke-linejoin="round"/>
 <circle cx="434" cy="104.0" r="5" fill="#65e8ce"/>
-<text x="26" y="193" font-size="15" fill="#b4c9df" font-weight="500" text-anchor="start">12/01</text>
+<text x="26" y="193" font-size="15" fill="#b4c9df" font-weight="500" text-anchor="start">12/02</text>
 <text x="230" y="193" font-size="17" fill="#65e8ce" font-weight="600" text-anchor="middle">近 30 天累计合并  +75</text>
-<text x="434" y="193" font-size="15" fill="#b4c9df" font-weight="500" text-anchor="end">12/30</text>
+<text x="434" y="193" font-size="15" fill="#b4c9df" font-weight="500" text-anchor="end">12/31</text>
 <path d="M26 212H434" stroke="#385472"/><g transform="translate(0 211)">
 <text x="26" y="33" font-size="15" fill="#88c3ff" font-weight="700" text-anchor="start">DIFY OFFICIAL PLUGINS</text>
-<text x="434" y="33" font-size="16" fill="#b4c9df" font-weight="500" text-anchor="end">12/01 – 12/30</text>
+<text x="434" y="33" font-size="16" fill="#b4c9df" font-weight="500" text-anchor="end">12/02 – 12/31</text>
 <text x="24" y="91" font-size="54" fill="#65e8ce" font-weight="700" text-anchor="start">#1</text>
 <text x="118" y="67" font-size="20" fill="#f2f7ff" font-weight="600" text-anchor="start">近 30 天排名</text>
 <rect x="312" y="44" width="124" height="32" rx="16" fill="#403926"/>
